@@ -41,7 +41,7 @@ abstract class Coin(world: World, texture: Texture) : Entity {
         shape.dispose()
     }
 
-    abstract fun onCollect(game: Main)
+    abstract fun onCollect(game: GameScreen)
 
     fun render(batch: SpriteBatch) {
         stateTime += Gdx.graphics.deltaTime
