@@ -1,0 +1,11 @@
+{
+	"id": "tanjiro",
+	"name": "Tanjiro Kamado",
+	"description": "Hinukami Kagura",
+	"price": 250.0,
+	"artists": [
+		"Raffa"
+	],
+	"date": "2025_04_24",
+	"texture": "tanjiro"
+}

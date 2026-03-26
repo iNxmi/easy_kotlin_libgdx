@@ -1,0 +1,11 @@
+{
+	"id": "carl",
+	"name": "Carl",
+	"description": "bananaaaaaaaaaaaaaaaaa",
+	"price": 499.98,
+	"artists": [
+		"dinosaria"
+	],
+	"date": "2024_08_24",
+	"texture": "carl"
+}

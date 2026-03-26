@@ -1,0 +1,11 @@
+{
+	"id": "pp",
+	"name":"pp",
+	"description": "Default skin -> 1",
+	"price": 1024.0,
+	"artists": [
+		"Memphis"
+	],
+	"date": "2024_02_05",
+	"texture": "pp"
+}

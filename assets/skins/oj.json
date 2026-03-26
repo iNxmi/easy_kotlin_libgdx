@@ -1,0 +1,11 @@
+{
+	"id": "oj",
+	"name": "Oj",
+	"description": "Default skin -> 0",
+	"price": 0.0,
+	"artists": [
+		"Memphis"
+	],
+	"date": "2024_02_05",
+	"texture": "oj"
+}

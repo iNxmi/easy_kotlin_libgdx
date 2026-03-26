@@ -1,0 +1,11 @@
+{
+	"id": "nyan",
+	"name": "Nyan Cat",
+	"description": "no description needed",
+	"price": 0.0,
+	"artists": [
+		"not me idk"
+	],
+	"date": "2024_08_20",
+	"texture": "nyan"
+}

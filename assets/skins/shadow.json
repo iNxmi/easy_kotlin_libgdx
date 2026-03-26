@@ -1,0 +1,11 @@
+{
+	"id": "shadow",
+	"name": "Shadow",
+	"description": "The ultimate lifeform",
+	"price": 250.0,
+	"artists": [
+		"Jockel"
+	],
+	"date": "2025_04_24",
+	"texture": "shadow"
+}

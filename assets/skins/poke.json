@@ -1,0 +1,11 @@
+{
+  "id": "poke",
+  "name": "Pokéball",
+  "description": "Gotta catch em all",
+  "price": 100.0,
+  "artists": [
+    "Jockel"
+  ],
+  "date": "2025_04_24",
+  "texture": "poke"
+}

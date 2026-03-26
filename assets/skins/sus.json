@@ -1,0 +1,11 @@
+{
+    "id": "sus",
+    "name": "SUS",
+    "description": "There is an imposter amogus",
+    "price": 505.0,
+    "artists": [
+      "Raffa"
+    ],
+    "date": "2025_04_24",
+    "texture": "sus"
+}

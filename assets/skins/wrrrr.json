@@ -1,0 +1,11 @@
+{
+	"id": "wrrrr",
+	"name": "Wrrrr",
+	"description": "Default skin -> 3",
+	"price": 4096.0,
+	"artists": [
+		"Memphis"
+	],
+	"date": "2024_02_05",
+	"texture": "wrrrr"
+}

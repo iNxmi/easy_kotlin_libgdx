@@ -1,0 +1,11 @@
+{
+    "id": "hot_stuff",
+    "name": "Hot Stuff",
+    "description": "Dont touch with bare hands",
+    "price": 815.20,
+    "artists": [
+      "Raffa"
+    ],
+    "date": "2025_04_24",
+    "texture": "hot_stuff"
+}

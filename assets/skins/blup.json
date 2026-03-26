@@ -1,0 +1,11 @@
+{
+	"id": "blup",
+	"name": "Blup",
+	"description": "Default skin -> 2",
+	"price": 2048.0,
+	"artists": [
+		"Memphis"
+	],
+	"date": "2024_02_05",
+	"texture": "blup"
+}

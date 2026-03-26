@@ -1,0 +1,11 @@
+{
+	"id": "bebra",
+	"name": "Bebra",
+	"description": "",
+	"price": 7777.77,
+	"artists": [
+		"Alexandr"
+	],
+	"date": "2024_08_20",
+	"texture": "bebra"
+}
